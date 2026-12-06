@@ -85,6 +85,7 @@ All the resources listed are community-driven: we cannot offer support but sugge
 * [zellij-qr-share (⭐9)](https://github.com/dbachelder/zellij-qr-share) show a web token as a QR code in the terminal for fast mobile authentication in the web UI.
 * [zellij-send-keys (⭐25)](https://github.com/atani/zellij-send-keys) send text/commands to specific panes like tmux send-keys
 * [zj-quit (⭐46)](https://github.com/cristiand391/zj-quit) a friendly `quit` plugin for zellij
+* [giky-zellij-media-queue](https://github.com/shisan12323/giky-zellij-media-queue) displays counts from a saved Giky API media task page. Loads through the Zellij CLI pipe without giving the pane task IDs, media URLs, or credentials.
 
 ## Coding Agent Management
 
