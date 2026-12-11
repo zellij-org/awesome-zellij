@@ -113,6 +113,7 @@ All the resources listed are community-driven: we cannot offer support but sugge
 
 # Integrations
 
+* [DSOXLab (⭐129)](https://github.com/stephrobert/dsoxlab) A Zellij-powered learning workspace for hands-on DevOps training: lessons beside real terminals, lab management, state-based assessment, hints and live resource gauges.
 * [fzf-zellij (⭐15)](https://github.com/k-kuroguro/fzf-zellij) Shell script to start fzf in a Zellij floating pane.
 * [theylix](https://codeberg.org/hobgoblina/theylix) Zellij, Helix, and various cli tools ([Yazi](https://github.com/sxyazi/yazi), [Lazygit](https://github.com/jesseduffield/lazygit), [LazySQL](https://github.com/jorgerojas26/lazysql), [Slumber](https://github.com/LucasPickering/slumber), [Serpl](https://github.com/yassinebridi/serpl), `git blame` via [Tig](https://github.com/jonas/tig)) as a zen-mode IDE
 * [yazelix (⭐1.2k)](https://github.com/luccahuguet/yazelix) zellij, yazi and nushell adding a File Tree to Helix & helix-friendly keybindigs for zellij!
