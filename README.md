@@ -88,6 +88,7 @@ All the resources listed are community-driven: we cannot offer support but sugge
 
 ## Coding Agent Management
 
+* [multiplexer-sidebar](https://github.com/milanglacier/multiplexer-sidebar) a persistent sidebar (full or compact view) and floating dashboard with live preview for tracking coding agents and managing sessions across Zellij and tmux. Standalone Python script with zero dependencies, polished like a Ratatui or Bubble Tea app.
 * [showy-quota (⭐26)](https://github.com/enieuwy/showy-quota) a standalone WASM status bar plugin showing live AI coding-plan quotas (Codex, Claude, Copilot, Gemini…), driven by CodexBar
 * [opencode-zellij-namer (⭐66)](https://github.com/24601/opencode-zellij-namer) AI-powered dynamic session naming for [OpenCode](https://opencode.ai), automatically renames sessions based on project context
 * [zellaude (⭐117)](https://github.com/ishefi/zellaude) a status bar plugin that shows Claude Code activity indicators on tabs
