@@ -76,6 +76,7 @@ All the resources listed are community-driven: we cannot offer support but sugge
 
 * [ghost (⭐68)](https://github.com/vdbulcke/ghost) spawn floating command terminal pane (interactive zrf)
 * [multitask (⭐152)](https://github.com/imsnif/multitask) a mini-CI as a Zellij plugin
+* [tile-mover](https://github.com/guttermonk/tile-mover) move live panes between tabs from the command line, over `zellij pipe` — the command zellij's BreakPane keybinds have no equivalent of
 * [zellij-attention (⭐63)](https://github.com/KiryuuLight/zellij-attention) add notification icons to tab names when panes need attention, designed for Claude Code
 * [zellij-bookmarks (⭐46)](https://github.com/yaroslavborbat/zellij-bookmarks) manage command bookmarks and quickly insert them into the terminal
 * [zellij-link-extended (⭐3)](https://github.com/bezbac/zellij-link-extended) extends the built-in link plugin to open files, directories, and links via a configurable command
